@@ -1,4 +1,4 @@
-# 🌌 Infiniverse — Catalogue & Liste Personnelle d'Animes
+# 🌌 Infiniverse - Catalogue & Liste Personnelle d'Animes
 
 Application web full-stack (**HTML/CSS/JS** multipage + **Node.js / Express / SQLite**) dédiée à l'exploration d'un catalogue d'animes avec gestion de comptes utilisateurs et liste personnelle.
 
