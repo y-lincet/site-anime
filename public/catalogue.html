@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08080d">
+  <meta name="description" content="InfiniVerse : streaming d'animés — nouveautés, classiques, avis et listes personnelles.">
+  <title>Catalogue – InfiniVerse</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%88%9E%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+  <div id="site-header"></div>
+  <main class="page wrap">
+    <div class="page-head"><h1>Catalogue</h1><p id="catalogue-count">Chargement…</p></div>
+    <div class="toolbar">
+      <div class="field-search"><i class="fa-solid fa-magnifying-glass"></i><input class="input" id="f-q" type="search" placeholder="Titre, genre, année…" aria-label="Rechercher dans le catalogue"></div>
+      <select class="select" id="f-sort" aria-label="Trier par">
+        <option value="pop">Les plus populaires</option><option value="rating">Les mieux notés</option><option value="new">Ajouts récents</option>
+        <option value="year">Année (récents d&rsquo;abord)</option><option value="az">Titre A → Z</option></select>
+      <select class="select" id="f-decade" aria-label="Période">
+        <option value="">Toutes les époques</option><option value="2020">2020 et après</option><option value="2010">Années 2010</option>
+        <option value="2000">Années 2000</option><option value="1990">Avant 2000</option></select>
+    </div>
+    <div class="chips" id="f-genres" role="group" aria-label="Genres"></div>
+    <div class="result-bar"><span id="result-text"></span><button class="link-btn" id="f-reset" hidden>Réinitialiser les filtres</button></div>
+    <div class="grid" id="results"></div>
+    <div class="load-more"><button class="btn btn-ghost" id="more" hidden>Afficher plus</button></div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/common.js"></script>
+  <script src="js/catalogue.js"></script>
+</body>
+</html>

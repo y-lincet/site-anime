@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription – InfiniVerse</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%88%9E%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="auth">
+  <aside class="auth-art">
+    <div class="mosaic" aria-hidden="true">
+        <div><img src="images/poster-death-note.jpg" alt=""><img src="images/poster-naruto.jpg" alt=""><img src="images/poster-kakegurui.jpg" alt=""></div>
+        <div><img src="images/poster-one-piece.jpg" alt=""><img src="images/poster-solo-leveling.jpg" alt=""><img src="images/poster-tokyo-ghoul.jpg" alt=""></div>
+        <div><img src="images/poster-my-hero-academia.jpg" alt=""><img src="images/poster-kakegurui.jpg" alt=""><img src="images/poster-death-note.jpg" alt=""></div></div>
+    <div class="copy"><a href="index.html" class="brand"><i class="fa-solid fa-infinity"></i>Infini<b>Verse</b></a>
+      <h2>Rejoignez la communauté InfiniVerse.</h2><p>Créez votre liste, notez vos animés préférés et partagez vos avis avec les autres fans.</p></div>
+  </aside>
+  <section class="auth-panel"><div class="auth-form">
+    <a href="index.html" class="auth-back"><i class="fa-solid fa-arrow-left"></i> Retour à l'accueil</a>
+    <h1>Créer un compte</h1><p class="sub">Gratuit, en moins d'une minute.</p>
+    <div class="alert" id="form-alert" role="alert"></div>
+    <form id="signupForm" novalidate>
+      <div class="field"><label for="signupUsername">Nom d'utilisateur</label>
+        <input class="input" type="text" id="signupUsername" autocomplete="username" maxlength="20" required>
+        <div class="hint">3 à 20 caractères : lettres, chiffres, . _ -</div><div class="err">Nom d'utilisateur invalide.</div></div>
+      <div class="field"><label for="signupEmail">Adresse email</label>
+        <input class="input" type="email" id="signupEmail" autocomplete="email" required><div class="err">Entrez une adresse email valide.</div></div>
+      <div class="field"><label for="signupPassword">Mot de passe</label>
+        <div class="pw-wrap"><input class="input" type="password" id="signupPassword" autocomplete="new-password" required>
+          <button type="button" class="pw-toggle" data-pw="signupPassword" aria-label="Afficher le mot de passe"><i class="fa-regular fa-eye"></i></button></div>
+        <div class="strength" id="strength" data-s="0"><span></span><span></span><span></span><span></span></div>
+        <div class="hint">8 caractères minimum</div><div class="err">Le mot de passe doit contenir au moins 8 caractères.</div></div>
+      <div class="field"><label for="confirmPassword">Confirmer le mot de passe</label>
+        <input class="input" type="password" id="confirmPassword" autocomplete="new-password" required><div class="err">Les mots de passe ne correspondent pas.</div></div>
+      <label class="check"><input type="checkbox" id="terms"><span>J'accepte les <a href="#">conditions d'utilisation</a>.</span></label>
+      <button type="submit" class="btn btn-primary" id="submit-btn">Créer mon compte</button>
+    </form>
+    <p class="auth-alt">Déjà membre ? <a href="connexion.html" id="to-login">Se connecter</a></p>
+  </div></section>
+</div>
+<script src="js/auth.js"></script>
+</body>
+</html>
